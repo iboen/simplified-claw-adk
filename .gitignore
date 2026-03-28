@@ -158,3 +158,6 @@ cython_debug/
 # uv
 .python-version
 .venv/
+
+.adk/
+my_assistant/.adk/
