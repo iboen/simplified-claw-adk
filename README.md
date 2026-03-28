@@ -29,7 +29,17 @@ To interact with your agent via the command line, run:
 uv run adk run my_assistant
 ```
 
+### 4. Skills Setup
+This project uses centralized skills. To make them available to your assistant, symlink them:
+
+```bash
+ln -s ../.agents/skills my_assistant/skills
+```
+
+*Note: `my_assistant/skills/` is ignored in Git as it points to your local `.agents` folder.*
+
 ## Project Structure
 - `my_assistant/`: Contains the agent logic and configuration.
+- `.agents/skills/`: Source directory for reusable Google Workspace skills.
 - `pyproject.toml`: Dependency definitions.
 - `uv.lock`: Locked dependency versions.
