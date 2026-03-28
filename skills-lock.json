@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "skills": {
+    "gws-calendar": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "dd7299b62e3ce9fb1996548a3238ca33e24f3958a06f89d0e1f5f7b8c828aad5"
+    },
+    "gws-calendar-agenda": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "6d57bdee60cf182aa728cccb28a89cac6e7c8e560ff15cefc8b3f4caeecc4179"
+    },
+    "gws-calendar-insert": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "2b49a0e9ae0e6e0114ff831af986d3d30f0e41aa11625e269df8c031658b3979"
+    },
+    "gws-docs": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "faae0cf37b265106f95f34e5e62d637c4a501a2047812a14ff1ba39a1416d84a"
+    },
+    "gws-docs-write": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "8b8fcd4536bcd225c7245cb7fdee7aabd9a9e4491f812f4204566b5615cbdf3b"
+    },
+    "gws-drive": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "3865eec9eabd5ab9f742bfd65099d7c0fd068672408cf77594b9ccc25697832a"
+    },
+    "gws-drive-upload": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "11a32c12ba8c00c2ba42426717d3ebc7726e82fdb2dde77daab3c7c70ea88145"
+    },
+    "gws-forms": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "abdf54edccc386c7030de6add82f3f7d79a9c343fd49dc8e44604463b42cd248"
+    },
+    "gws-gmail": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "9baa9653ac375cd6af69106796fa1ff06f3e15ea32a09a5bb8073a6ca67f9f77"
+    },
+    "gws-gmail-forward": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "7b29e97e359f3d70de17b54384d76b61e44901ac2e0c1d3c5b990f23b123111f"
+    },
+    "gws-gmail-read": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "cddde5a1693e2195bf913686ed0949c58df6c1f390ba2c4002fe3abcfbe6aae3"
+    },
+    "gws-gmail-reply": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "cb2ba8c21e41408a4da44ba9c1b21cc2dd9948d06852c268a2bd18de52ef877b"
+    },
+    "gws-gmail-reply-all": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "cbfb495e8750429d99df77e757f0758dcecb5da92ddd1ab9047cf351832a61ef"
+    },
+    "gws-gmail-send": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "ff259f6c6311b6ad37b856e9f3507bb91ea9618fbc65d79b46fb6d5e86473bae"
+    },
+    "gws-gmail-triage": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "a7beb81a01b36eb549ab8840d68a8cf96951f37cf701d69911b41cfd37b59218"
+    },
+    "gws-gmail-watch": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "8d2fda4adcd7571bb6a226b677f2f09540703e9803689994940c5de3ad6c5e4d"
+    },
+    "gws-sheets": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "05cc2ec1946a1de51b61b46675b7e906f6685899e8a93a655f31eaba5d8eb724"
+    },
+    "gws-sheets-append": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "62af0e0b61629d6ee61a87022d1098efe58d0da829ec6d55a89c8df1e1c8df37"
+    },
+    "gws-sheets-read": {
+      "source": "googleworkspace/cli",
+      "sourceType": "github",
+      "computedHash": "1f57914ac5c7628ec0e26b565d4fd0369de51f506328a741ab1fec9965dadcf9"
+    }
+  }
+}
