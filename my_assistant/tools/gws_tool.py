@@ -20,16 +20,6 @@ def get_my_skill_toolset() -> skill_toolset.SkillToolset:
         load_skill_from_dir(SKILLS_DIR / "gws-calendar-agenda"),
         load_skill_from_dir(SKILLS_DIR / "gws-calendar-insert"),
         
-        # Gmail
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-forward"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-read"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-reply"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-reply-all"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-send"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-triage"),
-        load_skill_from_dir(SKILLS_DIR / "gws-gmail-watch"),
-        
         # Docs
         load_skill_from_dir(SKILLS_DIR / "gws-docs"),
         load_skill_from_dir(SKILLS_DIR / "gws-docs-write"),
