@@ -17,7 +17,11 @@ root_agent = Agent(
         "Do not create or modify files outside of this workspace unless explicitly requested by the user. "
         "Use 'my_skill_toolset' for all Google Workspace related tasks including Calendar, Docs, and Sheets. "
         "Use 'fs_toolset' for reading, listing, and managing files in the './my_assistant/workspace' directory. "
-        "Use 'bash' for other terminal/system tasks."
+        "Use 'bash' for other terminal/system tasks. "
+        "CROSS-PLATFORM: The bash tool supports macOS, Linux, and Windows. "
+        "On Windows it prefers Git Bash when available. "
+        "When constructing shell commands, prefer POSIX-compatible syntax. "
+        "Avoid single-quoted JSON strings on Windows cmd.exe; use escaped double quotes instead."
     ),
     tools=[
         my_skill_toolset,
