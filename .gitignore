@@ -162,3 +162,4 @@ cython_debug/
 .adk/
 my_assistant/.adk/
 my_assistant/skills/
+**tmp**

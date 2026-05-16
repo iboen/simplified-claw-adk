@@ -1,14 +1,14 @@
 from google.adk.agents.llm_agent import Agent
-from my_assistant.tools.bash_tool import bash
-from my_assistant.tools.fs_tool import get_filesystem_toolset
-from my_assistant.tools.gws_tool import get_my_skill_toolset
+from .tools.bash_tool import bash
+from .tools.fs_tool import get_filesystem_toolset
+from .tools.gws_tool import get_my_skill_toolset
 
 # Initialize the toolsets
 my_skill_toolset = get_my_skill_toolset()
 fs_toolset = get_filesystem_toolset()
 
 root_agent = Agent(
-    model='gemini-3-flash-preview',
+    model='gemini-2.5-flash',
     name='root_agent',
     description="A comprehensive assistant capable of managing Google Workspace (Calendar, Docs, Sheets), local files, and executing system commands via bash.",
     instruction=(
